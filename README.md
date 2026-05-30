@@ -20,6 +20,18 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## DeepL API Setup
+
+Create a `.env.local` file in the project root and set your DeepL API key:
+
+```bash
+DEEPL_API_KEY=your-deepl-key
+```
+
+If you use DeepL Free, the app will automatically switch to `api-free.deepl.com` when the key ends with `:fx`. You can also override the base URL with `DEEPL_API_BASE_URL` if needed.
+
+After that, the translation button will send each hop through DeepL in sequence, including intermediary languages.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
